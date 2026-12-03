@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://*.environment.api.powerplatform.com https://*.logic.azure.com https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'self' mailto:; object-src 'none'">
+<meta name="theme-color" content="#0E2840">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Participant information for the ITU Cybersecurity Forum and CyberDrill for Europe 2026, Skopje, 9–11 December 2026: programme, rooms, venue map, dinner RSVP and organisers.">
+<title>CyberDrill 2026 · Participant information</title>
+<style>
+/*
+VOICE   practical event handbook: calm, factual, scannable on a phone
+IDEA    the delegate badge-pack: banner on top, then "where do I go, when"
+PICTURE the official ITU event banner, full width
+COLOUR  banner navy #163A56, ITU blue #0A8BC9, shield teal #2E9C8F; red only for the RSVP action
+TYPE    system sans; large hanging times in the programme
+*/
+:root{--navy:#163A56;--navy2:#0F2A40;--blue:#0A7BB5;--teal:#2E9C8F;--red:#C62828;--ink:#1D2733;--muted:#5A6774;--line:#E2E8EE;--soft:#F3F6F9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #0A8BC9;outline-offset:2px}
+h2,h3{color:var(--navy);line-height:1.25;margin:0 0 .5em}
+h2{font-size:clamp(1.4rem,3vw,1.75rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(900px 420px at 85% 0%,rgba(46,156,143,.28),transparent 65%),radial-gradient(700px 380px at 0% 100%,rgba(10,139,201,.25),transparent 60%),linear-gradient(180deg,#0E2840 0%,#163A56 100%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.3px);background-size:18px 18px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;padding-top:clamp(18px,3vw,36px);padding-bottom:clamp(30px,4vw,52px)}
+.banner{border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.banner img{display:block;width:100%;height:auto}
+.intro{margin-top:clamp(24px,3.5vw,40px);text-align:center}
+.kicker{margin:0 0 10px;font-size:.95rem;font-weight:600;color:#9FD4EC}
+.hero h1{margin:0 auto;max-width:900px;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.1;font-weight:800;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.lede{margin:14px auto 0;max-width:680px;font-size:clamp(1.02rem,1.8vw,1.2rem);color:#CFE0EC}
+.meta{list-style:none;padding:0;margin:26px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:rgba(255,255,255,.05)}
+.meta li{padding:14px 16px;border-left:1px solid rgba(255,255,255,.14)}
+.meta li:first-child{border-left:0}
+.meta .k{display:block;font-size:.78rem;color:#9FD4EC;font-weight:600}
+.meta .v{display:block;font-weight:700;color:#fff;font-size:1.02rem}
+@media (max-width:640px){.meta{grid-template-columns:1fr}.meta li{border-left:0;border-top:1px solid rgba(255,255,255,.14)}.meta li:first-child{border-top:0}}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font:inherit;font-weight:700;font-size:.98rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 6px 18px rgba(198,40,40,.35)}
+.btn.red:hover{background:#a71f1f;color:#fff}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.light:hover{background:#EAF3F9;color:var(--navy)}
+.btn.ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+@media (max-width:480px){.cta .btn{width:100%}}
+.btn[disabled]{opacity:.6;cursor:progress}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(14,40,64,.05)}
+nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--navy);padding:8px 12px;border-radius:6px;font-size:.93rem;font-weight:600}
+nav a:hover{background:var(--soft)}
+nav a.rsvp{color:var(--red)}
+
+section{padding:44px 0 6px}
+
+/* at a glance */
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.days{grid-template-columns:1fr}}
+.dcard{border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:10px;padding:16px 18px;background:#fff;position:relative}
+.dcard .d{font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--teal)}
+.dcard h3{margin:.15em 0 .4em;font-size:1.15rem}
+.dcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:.93rem}
+.dcard dt{color:var(--muted)}
+.dcard dd{margin:0;font-weight:600}
+.dcard .today{display:none;position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:99px}
+.dcard.is-today{border-color:var(--red);border-top-color:var(--red);box-shadow:0 4px 18px rgba(198,40,40,.12)}
+.dcard.is-today .today{display:block}
+.note{background:var(--soft);border-radius:10px;padding:14px 16px;margin-top:14px;font-size:.93rem}
+
+/* programme */
+.day{margin-top:26px}
+.dayhead{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:10px 0;border-bottom:2px solid var(--navy)}
+.dayhead h3{margin:0}
+.room{display:inline-block;background:#E6F4F2;color:#1E6E65;font-weight:700;font-size:.82rem;padding:2px 10px;border-radius:99px}
+.row{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.row .t{font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .s{font-weight:600}
+.row .p{color:var(--muted);font-size:.9rem;margin-top:3px}
+.row .p b{color:var(--ink);font-weight:600}
+.people-list{margin-top:10px}
+.people-list .lbl{display:inline-block;font-size:.75rem;font-weight:700;color:var(--teal);letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.people-list .mod{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:var(--soft);border-left:3px solid var(--teal);border-radius:6px;padding:8px 12px;margin-bottom:10px;font-size:.93rem}
+.people-list .mod .lbl{margin:0}
+.people-list .mod b{color:var(--navy)}
+.spk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.spk li{font-size:.92rem;line-height:1.35;padding:4px 0 4px 12px;border-left:2px solid var(--line)}
+.spk li b{display:block;color:var(--ink);font-weight:600}
+.spk li span{display:block;color:var(--muted);font-size:.86rem}
+@media (max-width:600px){.spk{grid-template-columns:1fr}}
+.row.brk{color:var(--muted)}.row.brk .s{font-weight:400}
+.row.hl{background:#FFF5F5;padding-left:10px;padding-right:10px;margin:0 -10px;border-radius:6px}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.track{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.track .tag{font-size:.75rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.05em}
+@media (max-width:600px){.row{grid-template-columns:1fr;gap:0}.tracks{grid-template-columns:1fr}}
+
+/* venue */
+.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px;align-items:start}
+@media (max-width:820px){.venue{grid-template-columns:1fr}}
+.where{list-style:none;padding:0;margin:0 0 16px}
+.where li{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.where b{color:var(--navy)}
+.plan img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block}
+
+/* social + rsvp */
+.social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.social{grid-template-columns:1fr}}
+.ev{border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.ev .time{font-size:1.6rem;font-weight:800;color:var(--navy);line-height:1.1}
+.ev h3{margin:.3em 0 .3em}
+.rsvphead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:6px}
+.rsvphead h2{margin:0}
+.deadline{background:#FDECEC;color:#8E1B1B;border-radius:99px;padding:6px 14px;font-size:.92rem}
+#rsvp .panel{border:2px solid var(--red);border-radius:12px;padding:22px;margin-top:18px}
+.field{margin-bottom:16px}
+.field>label,legend{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+fieldset{border:0;padding:0;margin:0 0 16px}
+.req{color:var(--red)}
+input[type=text],input[type=email],textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #9AA5B1;border-radius:8px;min-height:44px}
+textarea{min-height:80px;resize:vertical}
+input:focus,textarea:focus{border-color:#0A8BC9;outline:2px solid rgba(10,139,201,.3)}
+.opt{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400;cursor:pointer}
+.opt input{width:20px;height:20px;accent-color:var(--navy);flex:none}
+.inline{display:flex;flex-wrap:wrap;gap:0 26px}
+.diet{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0 16px}
+.err{display:none;color:var(--red);font-size:.88rem;font-weight:600;margin-top:4px}
+[aria-invalid="true"] .err{display:block}
+[aria-invalid="true"] input[type=text],[aria-invalid="true"] input[type=email],[aria-invalid="true"] textarea{border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media (max-width:600px){.two{grid-template-columns:1fr}}
+.hp{position:absolute;left:-5000px}
+.counter{font-size:.8rem;color:var(--muted);text-align:right}
+#formMsg{margin-top:10px;font-weight:600;color:var(--red)}
+.done h3{color:#1E7B4F}
+
+/* organisers */
+.orgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.orgs{grid-template-columns:1fr}}
+.org{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column;background:#fff;box-shadow:0 2px 14px rgba(14,40,64,.05)}
+.org.host{border-top-color:var(--red)}
+.facts{flex:1}
+.org .head{display:flex;align-items:center;gap:16px;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line);min-height:96px}
+.org .head img{height:56px;width:auto;flex:none}
+.org .role{font-size:.8rem;font-weight:700;color:var(--teal);letter-spacing:.04em}
+.org h3{margin:0}
+.facts{list-style:none;padding:0;margin:0 0 14px;font-size:.93rem}
+.facts li{padding:4px 0 4px 18px;position:relative}
+.facts li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.orglink{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--navy);color:var(--navy);font-weight:700;text-decoration:none}
+.orglink:hover{background:var(--navy);color:#fff}
+
+/* contacts */
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.people{grid-template-columns:1fr}}
+.person{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.person b{color:var(--navy)}
+.person a{text-decoration:none}
+
+footer{position:relative;margin-top:60px;color:#C9D7E3;text-align:center;font-size:.92rem;overflow:hidden;
+  background:radial-gradient(700px 300px at 50% 0%,rgba(46,156,143,.22),transparent 70%),linear-gradient(180deg,#163A56,#0E2840)}
+footer::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.3px);background-size:18px 18px;pointer-events:none}
+footer .wrap{position:relative;padding-top:40px;padding-bottom:32px;display:flex;flex-direction:column;align-items:center}
+.f-logos{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
+.f-org{display:flex;flex-direction:column;align-items:center;gap:8px}
+.f-org span{font-size:.75rem;font-weight:600;color:#9FD4EC}
+.f-org a{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:12px;padding:10px 16px;height:76px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.f-org img{height:56px;width:auto}
+.f-sep{width:1px;height:70px;background:rgba(255,255,255,.2);margin-top:22px}
+.f-title{margin:26px 0 4px;font-size:1.15rem;font-weight:700;color:#fff;text-wrap:balance}
+.f-sub{margin:0}
+.f-tag{display:inline-block;margin-top:12px;padding:4px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.25);color:#9FD4EC;font-weight:600;font-size:.85rem}
+.f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;margin:22px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.14);width:100%;max-width:760px}
+.f-links a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;font-weight:600}
+.f-links a:hover{background:rgba(255,255,255,.1)}
+.f-copy{margin:14px 0 0;font-size:.82rem;color:#93A9BC}
+.f-top{margin-top:10px;color:#9FD4EC;font-size:.85rem;text-decoration:none}
+.f-top:hover{color:#fff}
+@media (max-width:480px){.f-sep{display:none}}
+
+
+/* now / next (shown only during the event) */
+.nownext{margin:0 0 22px;border-radius:12px;background:linear-gradient(135deg,#163A56,#0E2840);color:#fff;padding:16px 18px;box-shadow:0 8px 24px rgba(14,40,64,.18)}
+.nownext .nn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline}
+.nownext .nn+.nn{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.15)}
+.nownext .tag{font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:6px;background:var(--red)}
+.nownext .tag.next{background:rgba(255,255,255,.18)}
+.nownext .t{font-weight:700}
+.nownext .w{grid-column:2;color:#9FD4EC;font-size:.88rem}
+/* day chips */
+.daychips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 6px}
+.daychips a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;padding:8px;border:1.5px solid var(--line);border-radius:10px;text-decoration:none;color:var(--navy);font-weight:700;font-size:.92rem;text-align:center;background:#fff}
+.daychips a span{font-weight:500;font-size:.8rem;color:var(--muted)}
+.daychips a:hover,.daychips a:focus-visible{border-color:var(--teal)}
+/* nav: active state and scroll hint */
+nav a.on{background:#E6F4F2;color:#1E6E65}
+@media (max-width:760px){nav{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+/* contact buttons */
+.pacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pbtn{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:9px;background:var(--soft);border:1px solid var(--line);color:var(--navy);font-weight:600;font-size:.9rem;text-decoration:none;overflow-wrap:anywhere}
+.pbtn:hover{border-color:var(--teal)}
+/* phone tuning */
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .hero .wrap{padding-top:14px}
+  .banner{border-radius:10px}
+  .kicker{font-size:.88rem}
+  section{padding-top:34px}
+  .dayhead{position:sticky;top:49px;background:#fff;z-index:2}
+  .pacts .pbtn{width:100%;justify-content:center}
+  #rsvp .panel{padding:16px;margin-left:-4px;margin-right:-4px}
+  .row.hl{margin:0 -6px;padding-left:6px;padding-right:6px}
+  .where li{grid-template-columns:96px 1fr}
+}
+@media print{nav,.cta,#rsvp .panel,.plan{display:none}body{font-size:11pt}.row.hl{background:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="banner"><img src="banner.jpg" width="1401" height="789" alt="ITU Events: ITU Cybersecurity Forum and CyberDrill 2026 for Europe, 09–11 December 2026, Skopje, North Macedonia. #ITUCyberDrill, itu.int/go/CFCDEUR26. Hosted by AEK / MKD-CIRT, organised by ITU."></div>
+    <div class="intro">
+      <p class="kicker">ITU Cybersecurity Forum and CyberDrill for Europe 2026</p>
+      <h1>Cyber Resilience in the AI Era and Emerging Technologies</h1>
+      <p class="lede">From policy and preparedness to incident response and industry action</p>
+      <ul class="meta">
+        <li><span class="k">Dates</span><span class="v">9–11 December 2026</span></li>
+        <li><span class="k">Venue</span><span class="v">Hotel Aleksandar Palace, Skopje</span></li>
+        <li><span class="k">Format</span><span class="v">Forum · Training · CyberDrill</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn red" href="#rsvp">RSVP for the dinner · 09 Dec</a>
+        <a class="btn light" href="#programme">View programme</a>
+        <a class="btn ghost" href="https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CyberDrill-2026/ITU-Cybersecurity-Forum-and-CyberDrill-for-Europe-2026.aspx" target="_blank" rel="noopener noreferrer">Official ITU event page ↗</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#glance">At a glance</a><a href="#programme">Programme</a><a href="#venue">Rooms &amp; map</a><a href="#social">Tour &amp; dinner</a><a class="rsvp" href="#rsvp">RSVP</a><a href="#organisers">Organisers</a><a href="#contacts">Contacts</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="glance" aria-labelledby="h-glance">
+  <div id="nownext" class="nownext" hidden aria-live="polite"></div>
+  <h2 id="h-glance">At a glance</h2>
+  <div class="days">
+    <article class="dcard" data-date="2026-12-09"><span class="today">Today</span>
+      <div class="d">DAY 1 · WED 09 DEC</div><h3>Cybersecurity Forum</h3>
+      <dl><dt>Room</dt><dd>Hall 4, ground floor</dd><dt>Registration</dt><dd>08:30</dd><dt>Sessions</dt><dd>09:30–17:00</dd><dt>Evening</dt><dd>Tour 17:00 · Dinner 19:30</dd></dl></article>
+    <article class="dcard" data-date="2026-12-10"><span class="today">Today</span>
+      <div class="d">DAY 2 · THU 10 DEC</div><h3>Training</h3>
+      <dl><dt>Rooms</dt><dd>Halls 2 and 3, mezzanine</dd><dt>Registration</dt><dd>08:30</dd><dt>Sessions</dt><dd>09:00–16:30</dd><dt>Format</dt><dd>Two parallel tracks + tabletop</dd></dl></article>
+    <article class="dcard" data-date="2026-12-11"><span class="today">Today</span>
+      <div class="d">DAY 3 · FRI 11 DEC</div><h3>CyberDrill exercises</h3>
+      <dl><dt>Room</dt><dd>Hall 4, ground floor</dd><dt>Start</dt><dd>09:00 team setup</dd><dt>Sessions</dt><dd>09:00–16:30</dd><dt>Format</dt><dd>3 scenarios on the Cyber Range</dd></dl></article>
+  </div>
+  <div class="note"><strong>Good to know:</strong> the event is paperless and held in English. Local time is CET (UTC+1). Expect 0–8 °C outside, so bring a warm coat for the tour.</div>
+</section>
+
+<section id="programme" aria-labelledby="h-prog">
+  <h2 id="h-prog">Programme</h2>
+  <div class="daychips"><a href="#day1">Day 1 · Wed<span>Forum</span></a><a href="#day2">Day 2 · Thu<span>Training</span></a><a href="#day3">Day 3 · Fri<span>CyberDrill</span></a></div>
+
+  <div class="day" id="day1">
+    <div class="dayhead"><h3>Day 1 · Forum · Wednesday, 09 December</h3><span class="room">Hall 4 · ground floor</span></div>
+    <div class="row brk"><div class="t">08:30–09:30</div><div class="s">Registration</div></div>
+    <div class="row"><div class="t">09:30–10:00</div><div><div class="s">Opening Ceremony</div><div class="people-list"><div class="lbl">Speakers</div><ul class="spk"><li><b>H.E. Stefan Andonovski</b><span>Minister of Digital Transformation, North Macedonia</span></li><li><b>Ms. Rita Columbia</b><span>UN Resident Coordinator in North Macedonia</span></li><li><b>Dr. Cosmas Luckyson Zavazava</b><span>Director, ITU Telecommunication Development Bureau (video message)</span></li><li><b>Dr. Orce Simov</b><span>President of the Commission of AEK</span></li><li><b>Mr. Nusret Haliti</b><span>Director of the Agency for Electronic Communications (AEC), North Macedonia</span></li><li><b>Mr. Jaroslaw Ponder</b><span>Head of the ITU Office for Europe</span></li></ul></div></div></div>
+    <div class="row brk"><div class="t">10:00–10:30</div><div class="s">Group photo and networking break</div></div>
+    <div class="row"><div class="t">10:30–12:00</div><div><div class="s">Session 1: Strengthening National Cybersecurity Capacity: National Cybersecurity Entities in the AI Era</div><div class="people-list"><div class="mod"><span class="lbl">Moderator</span><span class="who"><b>Mr. Jaroslaw Ponder</b> · ITU Office for Europe</span></div><div class="lbl">Panellists</div><ul class="spk"><li><b>Mr. Wojciech Berezowski</b><span>Ministry of Digital Affairs of Poland</span></li><li><b>Mr. Giorgi Pirveli</b><span>Digital Governance Agency, Georgia</span></li><li><b>Mr. Gilles Schwoerer</b><span>WB3C</span></li><li><b>Ms. Tanja Maras</b><span>RCC</span></li><li><b>Mr. Andrea Beccalli</b><span>ICANN</span></li><li><b>Mr. Aleksandar Acev</b><span>North Macedonia</span></li></ul></div></div></div>
+    <div class="row brk"><div class="t">12:00–13:30</div><div class="s">Lunch break</div></div>
+    <div class="row"><div class="t">13:30–15:00</div><div><div class="s">Session 2: The Role of Industry: Building a Secure and Resilient AI Ecosystem</div><div class="people-list"><div class="mod"><span class="lbl">Moderator</span><span class="who"><b>Ms. Valentina Stadnic</b> · ITU Office for Europe</span></div><div class="lbl">Panellists</div><ul class="spk"><li><b>Mr. Arnaud Taddei</b><span>Chair of ITU-T SG17</span></li><li><b>Mr. Félix Antonio Barrio Juárez</b><span>INCIBE</span></li><li><b>Ms. Daniela Androvic</b><span>RATEL</span></li><li><b>Mr. François Rodriguez</b><span>Realtyme</span></li><li><b>Mr. Filip Simeonov</b><span>Tessa Sec</span></li><li><b>Mr. Saso Mickov</b><span>North Macedonia</span></li></ul></div></div></div>
+    <div class="row"><div class="t">15:00–16:30</div><div><div class="s">Session 3: Preparing for the Next Generation of Cyber Threats: AI, Quantum Technologies and Beyond</div><div class="people-list"><div class="mod"><span class="lbl">Moderator</span><span class="who"><b>Mr. Marwan Ben Rached</b> · ITU</span></div><div class="lbl">Panellists</div><ul class="spk"><li><b>Ms. Debora Comparin</b><span>ITU-T FG-TIDA</span></li><li><b>Mr. David Vincente</b><span>Andorra Digital</span></li><li><b>Mr. David Wright</b><span>SWGfL</span></li><li><b>Ms. Cristina Cristina</b><span>DNSC Romania</span></li><li><b>Mr. Dimitar Bogatinov</b><span>North Macedonia</span></li></ul></div></div></div>
+    <div class="row"><div class="t">16:30–16:50</div><div><div class="s">Special Session: Subregional Assessment on Status of Child Online Protection in Western Balkans, Georgia, Moldova and Ukraine</div><div class="people-list"><div class="lbl">Speakers</div><ul class="spk"><li><b>Ms. Sophie Kiladze</b><span>UN Committee on the Rights of the Child</span></li><li><b>Mr. David Wright</b><span>SWGfL</span></li><li><b>Mr. Boris Radanovic</b><span>SWGfL</span></li></ul></div></div></div>
+    <div class="row"><div class="t">16:50–17:00</div><div class="s">Forum takeaways and closing of Day 1</div></div>
+    <div class="row hl"><div class="t">17:00</div><div><div class="s">Sightseeing tour of Skopje</div><div class="p">Buses leave from the hotel entrance</div></div></div>
+    <div class="row hl"><div class="t">19:30</div><div><div class="s">Dinner at Restaurant Roosty</div><div class="p">Blvd. Partizanski Odredi 89 · <a href="#rsvp">RSVP required</a></div></div></div>
+  </div>
+
+  <div class="day" id="day2">
+    <div class="dayhead"><h3>Day 2 · Training · Thursday, 10 December</h3><span class="room">Halls 2 and 3 · mezzanine</span></div>
+    <div class="row brk"><div class="t">08:30–09:00</div><div class="s">Registration</div></div>
+    <div class="row"><div class="t">09:00–15:00</div><div><div class="s">Parallel training tracks <span class="muted" style="font-weight:400">(lunch 12:00–13:00)</span></div>
+      <div class="tracks">
+        <div class="track"><div class="tag">Track A · FIRST</div>Cyber Threat Intelligence</div>
+        <div class="track"><div class="tag">Track B · ICANN</div>Securing DNS Infrastructure and Operations: Practical Implementation of KINDNS and Credential Management</div>
+      </div></div></div>
+    <div class="row"><div class="t">15:00–16:30</div><div class="s">Navigating the Fog of AI-Driven Cyber Crises: An Express Incident Response Tabletop Exercise</div></div>
+  </div>
+
+  <div class="day" id="day3">
+    <div class="dayhead"><h3>Day 3 · Scenario-based exercises · Friday, 11 December</h3><span class="room">Hall 4 · ground floor</span></div>
+    <div class="row"><div class="t">09:00–09:30</div><div><div class="s">Team setup and scenario briefing</div><div class="p">Form teams and register team accounts on the Cyber Range</div></div></div>
+    <div class="row"><div class="t">09:30–11:30</div><div class="s">Scenario 1: ITU</div></div>
+    <div class="row"><div class="t">11:30–13:30</div><div class="s">Scenario 2: FIRST</div></div>
+    <div class="row brk"><div class="t">13:30–14:30</div><div class="s">Lunch break</div></div>
+    <div class="row"><div class="t">14:30–16:30</div><div class="s">Scenario 3: CyberRanges</div></div>
+  </div>
+  <p class="small muted" style="margin-top:12px">The programme may change. The latest agenda is on the <a href="https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CyberDrill-2026/ITU-Cybersecurity-Forum-and-CyberDrill-for-Europe-2026.aspx" target="_blank" rel="noopener noreferrer">official ITU event page</a>.</p>
+</section>
+
+<section id="venue" aria-labelledby="h-venue">
+  <h2 id="h-venue">Rooms and venue map</h2>
+  <div class="venue">
+    <div>
+      <p><strong>Hotel Aleksandar Palace</strong><br>Blvd. 8th September No. 15, 1000 Skopje<br>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Aleksandar+Palace+Skopje" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></p>
+      <ul class="where">
+        <li><b>Day 1 · Wed</b><span><strong>Hall 4</strong>, ground floor</span></li>
+        <li><b>Day 2 · Thu</b><span><strong>Halls 2 and 3</strong>, mezzanine</span></li>
+        <li><b>Day 3 · Fri</b><span><strong>Hall 4</strong>, ground floor</span></li>
+      </ul>
+      <p class="small"><strong>To Hall 4:</strong> from the main entrance, walk along the corridor to the right of the lobby, then turn left at the end. The sign reads <em>Conference Hall 4</em>.</p>
+      <p class="small"><strong>To Halls 2 and 3:</strong> go up to the mezzanine. The halls are on the right-hand side of the plan.</p>
+    </div>
+    <a class="plan" href="venue-map.jpg" target="_blank" rel="noopener"><img src="venue-map.jpg" width="1800" height="1200" loading="lazy" decoding="async" alt="Floor plan of Hotel Aleksandar Palace: a red route leads from the main entrance along the corridor right of the lobby to Conference Hall 4 on the ground floor. Halls 2, 3 and 4 of the mezzanine are shown on the right."><span class="small muted">Tap the plan to open it full size</span></a>
+  </div>
+</section>
+
+<section id="social" aria-labelledby="h-social">
+  <h2 id="h-social">Tour and dinner · Wednesday, 09 December</h2>
+  <div class="social">
+    <div class="ev"><div class="time">17:00</div><h3>Sightseeing tour of Skopje</h3><p class="small" style="margin:0">Buses leave from the hotel entrance straight after the forum closes. Wear comfortable shoes and a warm coat.</p></div>
+    <div class="ev"><div class="time">19:30</div><h3>Dinner at Restaurant Roosty</h3><p class="small" style="margin:0">Blvd. Partizanski Odredi 89, 1000 Skopje<br><a href="https://www.google.com/maps/search/?api=1&amp;query=42.0014769,21.4034939" target="_blank" rel="noopener noreferrer">Map ↗</a> · <a href="https://roosty.mk/en/homepage/" target="_blank" rel="noopener noreferrer">roosty.mk ↗</a> · <a href="tel:+38975478134">+389 75 478 134</a></p></div>
+  </div>
+
+  <div id="rsvp">
+  <div class="panel">
+    <div class="rsvphead"><h2>Dinner RSVP</h2><span class="deadline">Reply by <strong id="deadlineText"></strong></span></div>
+    <p>Please tell us whether you will join the dinner at Restaurant Roosty and whether you have any dietary requirements.</p>
+    <div id="rsvpArea">
+    <form id="rsvpForm" novalidate>
+      <div class="hp" aria-hidden="true"><label for="website">Leave empty</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+      <div class="two">
+        <div class="field" id="f-name"><label for="name">Full name <span class="req">*</span></label><input type="text" id="name" autocomplete="name" maxlength="120"><div class="err">Please enter your full name.</div></div>
+        <div class="field" id="f-org"><label for="org">Organisation <span class="req">*</span></label><input type="text" id="org" autocomplete="organization" maxlength="160"><div class="err">Please enter your organisation.</div></div>
+      </div>
+      <div class="two">
+        <div class="field" id="f-country"><label for="country">Country <span class="req">*</span></label><input type="text" id="country" list="countries" autocomplete="country-name" placeholder="Start typing…"><datalist id="countries"></datalist><div class="err">Please choose a country from the list.</div></div>
+        <div class="field" id="f-email"><label for="email">E-mail <span class="req">*</span></label><input type="email" id="email" autocomplete="email" maxlength="160"><div class="err">Please enter a valid e-mail address.</div></div>
+      </div>
+      <fieldset id="f-attend"><legend>Will you attend the dinner on 09.12.2026? <span class="req">*</span></legend>
+        <div class="inline"><label class="opt"><input type="radio" name="attend" value="Yes"> Yes, I will attend</label><label class="opt"><input type="radio" name="attend" value="No"> No, I will not attend</label></div>
+        <div class="err">Please choose one.</div></fieldset>
+      <div id="dinnerFields" hidden>
+        <fieldset id="f-tour"><legend>Will you join the sightseeing tour at 17:00?</legend>
+          <div class="inline"><label class="opt"><input type="radio" name="tour" value="Yes"> Yes</label><label class="opt"><input type="radio" name="tour" value="No"> No</label></div></fieldset>
+        <fieldset id="f-diet"><legend>Do you have any dietary requirements or food restrictions? <span class="req">*</span></legend>
+          <div class="inline"><label class="opt"><input type="radio" name="diet" value="No"> No</label><label class="opt"><input type="radio" name="diet" value="Yes"> Yes</label></div>
+          <div class="err">Please choose one.</div></fieldset>
+        <div id="dietFields" hidden>
+          <fieldset id="f-dietopts"><legend>Select all that apply <span class="req">*</span></legend>
+            <div class="diet" id="dietGrid"></div><div class="err">Please select at least one option.</div></fieldset>
+          <div class="field" id="f-details"><label for="details">Details or allergies <span class="req" id="detailsReq" hidden>*</span></label>
+            <textarea id="details" maxlength="300"></textarea><div class="counter" id="count">0 / 300</div>
+            <div class="err">Please describe the "Other" requirement or your allergy so the restaurant can prepare safely.</div></div>
+        </div>
+      </div>
+      <p class="small muted" id="privacy"><strong>Privacy:</strong> AEK / MKD-CIRT uses these details only to organise the dinner. Dietary requirements go only to Restaurant Roosty and are deleted after the event. To correct or delete your data, write to <a href="mailto:cyberdrill@mkd-cirt.mk">cyberdrill@mkd-cirt.mk</a>. This follows the Law on Personal Data Protection of North Macedonia and the GDPR.</p>
+      <div class="field" id="f-consent"><label class="opt" style="align-items:flex-start"><input type="checkbox" id="consent" style="margin-top:3px"> <span>I agree that my information, including dietary requirements, is used by AEK / MKD-CIRT only to organise the dinner, shared only with the restaurant, and deleted after the event. <span class="req">*</span></span></label><div class="err">Your consent is needed to register.</div></div>
+      <button type="submit" class="btn red" id="submitBtn">Review and send RSVP</button>
+      <div id="formMsg" role="alert"></div>
+    </form>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="organisers" aria-labelledby="h-org">
+  <h2 id="h-org">About the organisers</h2>
+  <p class="muted">The event is organised by ITU and hosted by the Agency for Electronic Communications (AEK) of North Macedonia through its national CIRT, MKD-CIRT. It is part of the ITU Regional Initiative for Europe on trust and confidence in the use of ICTs, agreed at the World Telecommunication Development Conference 2025 (WTDC-25).</p>
+  <div class="orgs">
+    <article class="org">
+      <div class="head"><img src="logo-itu.png" alt="ITU logo" width="83" height="90"><div><div class="role">ORGANISER</div><h3>International Telecommunication Union (ITU)</h3></div></div>
+      <ul class="facts">
+        <li>The United Nations specialized agency for digital technologies (ICTs).</li>
+        <li>194 Member States, plus more than 1,000 companies, universities and international and regional organisations.</li>
+        <li>Founded in 1865 and headquartered in Geneva, it is the oldest agency in the UN family.</li>
+        <li>Works in three sectors: Radiocommunication (ITU-R), Standardization (ITU-T) and Development (ITU-D).</li>
+        <li>Through its ITU-D cybersecurity programme, ITU helps countries set up and strengthen national CIRTs, publishes the Global Cybersecurity Index, and runs regional CyberDrills such as this one.</li>
+      </ul>
+      <a class="orglink" href="https://www.itu.int/en/about" target="_blank" rel="noopener noreferrer">About ITU ↗</a>
+    </article>
+    <article class="org host">
+      <div class="head"><img src="logo-mkd-cirt.png" alt="AEK / MKD-CIRT logo" width="125" height="96"><div><div class="role">HOST</div><h3>MKD-CIRT · Agency for Electronic Communications (AEK)</h3></div></div>
+      <ul class="facts">
+        <li>The national CSIRT of North Macedonia, organised as a separate sector within the Agency for Electronic Communications (AEK).</li>
+        <li>Established in January 2016. Its tasks are set by the Law on Security of Network and Information Systems (Official Gazette No. 135/2025).</li>
+        <li>Monitors and analyses cyber threats, issues early warnings and coordinates the response to incidents.</li>
+        <li>National coordinator for coordinated vulnerability disclosure (CVD). Vulnerabilities can also be reported anonymously.</li>
+        <li>FIRST Full Member and Trusted Introducer accredited. Its services follow the FIRST CSIRT Services Framework.</li>
+      </ul>
+      <a class="orglink" href="https://mkd-cirt.mk/" target="_blank" rel="noopener noreferrer">Visit mkd-cirt.mk ↗</a>
+    </article>
+  </div>
+</section>
+
+<section id="contacts" aria-labelledby="h-contacts">
+  <h2 id="h-contacts">Contacts</h2>
+  <div class="people">
+    <div class="person"><b>Elizabeta Dvojakova</b><br><span class="small muted">Head of International Relations, AEC</span><div class="pacts"><a class="pbtn" href="tel:+38970222904">Call +389 70 222 904</a><a class="pbtn" href="mailto:elizabeta.dvojakova@aec.mk">elizabeta.dvojakova@aec.mk</a></div></div>
+    <div class="person"><b>Biljana Jovanovska Baleski</b><br><span class="small muted">Advisor, MKD-CIRT</span><div class="pacts"><a class="pbtn" href="tel:+38971371334">Call +389 71 371 334</a><a class="pbtn" href="mailto:biljana.jovanovska@aec.mk">biljana.jovanovska@aec.mk</a></div></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="f-logos">
+    <div class="f-org"><span>Organised by</span><a href="https://www.itu.int/en/about" target="_blank" rel="noopener noreferrer"><img src="logo-itu.png" alt="ITU" width="83" height="90"></a></div>
+    <div class="f-sep" aria-hidden="true"></div>
+    <div class="f-org"><span>Hosted by</span><a href="https://mkd-cirt.mk/" target="_blank" rel="noopener noreferrer"><img src="logo-mkd-cirt.png" alt="AEK / MKD-CIRT" width="125" height="96"></a></div>
+  </div>
+  <p class="f-title">ITU Cybersecurity Forum and CyberDrill for Europe 2026</p>
+  <p class="f-sub">9–11 December 2026 · Hotel Aleksandar Palace, Skopje, North Macedonia</p>
+  <span class="f-tag">#ITUCyberDrill</span>
+  <div class="f-links" role="navigation" aria-label="Footer">
+    <a href="#programme">Programme</a>
+    <a href="#rsvp">Dinner RSVP</a>
+    <a href="#contacts">Contacts</a>
+    <a href="https://www.itu.int/en/ITU-D/Cybersecurity/Pages/CyberDrill-2026/ITU-Cybersecurity-Forum-and-CyberDrill-for-Europe-2026.aspx" target="_blank" rel="noopener noreferrer">Official ITU event page ↗</a>
+    <a href="#privacy">Privacy</a>
+  </div>
+  <p class="f-copy">© 2026 Agency for Electronic Communications (AEK) · MKD-CIRT · 21 Kej Dimitar Vlahov, 1000 Skopje</p>
+  <a class="f-top" href="#">Back to top ↑</a>
+</div></footer>
+
+<script>
+{
+/* ===== CONFIG: edit before publishing ===== */
+const CONFIG = {
+  // Power Automate flow "CyberDrill 2026 RSVP to Excel" (HTTP GET trigger). Each RSVP becomes a row in
+  // OneDrive › CyberDrill 2026 - Participant Page › CyberDrill2026_Dinner_RSVP.xlsx. Empty = e-mail fallback.
+  FORM_ENDPOINT: "https://default83fe6583dc1c4c4bad446ff3fffce1.48.environment.api.powerplatform.com/powerautomate/automations/direct/cu/24/workflows/817c05f8970c4b2dadbf6fdfe717c66e/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=t2hEDrqLw7DPytekWS3C1s43wKa5e4DACDyBWgq8pKk",
+  FALLBACK_EMAIL: "cyberdrill@mkd-cirt.mk",
+  RSVP_DEADLINE: "2026-12-09T13:00:00+01:00",
+  RSVP_DEADLINE_LABEL: "Wednesday, 09 December 2026, 13:00"
+};
+/* ========================================= */
+const $ = (s, c = document) => c.querySelector(s);
+const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* Now / next during the event (Skopje time) */
+const SCHEDULE = [
+  ["2026-12-09","08:30","09:30","Registration","Hall 4"],
+  ["2026-12-09","09:30","10:00","Opening Ceremony","Hall 4"],
+  ["2026-12-09","10:00","10:30","Group photo and networking break","Hall 4"],
+  ["2026-12-09","10:30","12:00","Session 1: National Cybersecurity Entities in the AI Era","Hall 4"],
+  ["2026-12-09","12:00","13:30","Lunch break",""],
+  ["2026-12-09","13:30","15:00","Session 2: The Role of Industry","Hall 4"],
+  ["2026-12-09","15:00","16:30","Session 3: AI, Quantum Technologies and Beyond","Hall 4"],
+  ["2026-12-09","16:30","16:50","Special Session: Child Online Protection","Hall 4"],
+  ["2026-12-09","16:50","17:00","Forum takeaways and closing","Hall 4"],
+  ["2026-12-09","17:00","19:30","Sightseeing tour of Skopje","Buses leave from the hotel entrance"],
+  ["2026-12-09","19:30","23:59","Dinner at Restaurant Roosty","Blvd. Partizanski Odredi 89"],
+  ["2026-12-10","08:30","09:00","Registration",""],
+  ["2026-12-10","09:00","12:00","Training: FIRST (CTI) and ICANN (DNS)","Halls 2 and 3, mezzanine"],
+  ["2026-12-10","12:00","13:00","Lunch break",""],
+  ["2026-12-10","13:00","15:00","Training: FIRST (CTI) and ICANN (DNS), continued","Halls 2 and 3, mezzanine"],
+  ["2026-12-10","15:00","16:30","Tabletop exercise: AI-driven cyber crises","Halls 2 and 3, mezzanine"],
+  ["2026-12-11","09:00","09:30","Team setup and scenario briefing","Hall 4"],
+  ["2026-12-11","09:30","11:30","Scenario 1: ITU","Hall 4"],
+  ["2026-12-11","11:30","13:30","Scenario 2: FIRST","Hall 4"],
+  ["2026-12-11","13:30","14:30","Lunch break",""],
+  ["2026-12-11","14:30","16:30","Scenario 3: CyberRanges","Hall 4"]
+];
+const nowNext = () => {
+  try {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Skopje",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(p => [p.type,p.value]));
+    const d = parts.year + "-" + parts.month + "-" + parts.day, t = parts.hour + ":" + parts.minute;
+    const box = $("#nownext");
+    const today = SCHEDULE.filter(r => r[0] === d);
+    if (!today.length) { box.hidden = true; return; }
+    const cur = today.find(r => r[1] <= t && t < r[2]);
+    const next = today.find(r => r[1] > t);
+    const line = (tag, r, cls) => '<div class="nn"><span class="tag ' + cls + '">' + tag + '</span><span class="t">' + (r[2] === "23:59" ? "From " + esc(r[1]) : esc(r[1]) + '–' + esc(r[2])) + ' · ' + esc(r[3]) + '</span>' + (r[4] ? '<span class="w">' + esc(r[4]) + '</span>' : '') + '</div>';
+    let h = "";
+    if (cur) h += line("NOW", cur, "");
+    if (next) h += line("NEXT", next, "next");
+    box.innerHTML = h; box.hidden = !h;
+  } catch (e) {}
+};
+nowNext(); setInterval(nowNext, 60000);
+
+/* Highlight the section in view in the top menu */
+if ("IntersectionObserver" in window) {
+  const links = $$("nav .wrap a");
+  const spy = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    links.forEach(a => {
+      const on = a.getAttribute("href") === "#" + en.target.id;
+      a.classList.toggle("on", on);
+      if (on && a.scrollIntoView) a.parentElement.scrollTo({left: a.offsetLeft - 16, behavior: "smooth"});
+    });
+  }), {rootMargin: "-45% 0px -50% 0px"});
+  links.forEach(a => { const t = document.querySelector(a.getAttribute("href")); if (t) spy.observe(t); });
+}
+
+/* Highlight today's day during the event (Skopje time) */
+try {
+  const today = new Intl.DateTimeFormat("en-CA", {timeZone: "Europe/Skopje", year: "numeric", month: "2-digit", day: "2-digit"}).format(new Date());
+  $$(".dcard").forEach(c => { if (c.dataset.date === today) c.classList.add("is-today"); });
+} catch (e) {}
+
+const area = $("#rsvpArea");
+$("#deadlineText").textContent = CONFIG.RSVP_DEADLINE_LABEL;
+
+if (Date.now() > new Date(CONFIG.RSVP_DEADLINE).getTime()) {
+  area.innerHTML = '<p><strong>RSVP is closed.</strong> For late changes please contact <a href="mailto:' + CONFIG.FALLBACK_EMAIL + '">' + CONFIG.FALLBACK_EMAIL + '</a>.</p>';
+} else {
+  const COUNTRIES = ["Albania","Andorra","Armenia","Austria","Azerbaijan","Belarus","Belgium","Bosnia and Herzegovina","Bulgaria","Croatia","Cyprus","Czechia","Denmark","Estonia","Finland","France","Georgia","Germany","Greece","Holy See","Hungary","Iceland","Ireland","Israel","Italy","Kazakhstan","Kosovo","Kyrgyzstan","Latvia","Liechtenstein","Lithuania","Luxembourg","Malta","Moldova","Monaco","Montenegro","Netherlands","North Macedonia","Norway","Poland","Portugal","Romania","Russian Federation","San Marino","Serbia","Slovakia","Slovenia","Spain","Sweden","Switzerland","Tajikistan","Türkiye","Turkmenistan","Ukraine","United Kingdom","Uzbekistan","Canada","United States","International organisation","Other"];
+  $("#countries").innerHTML = COUNTRIES.map(c => '<option value="' + esc(c) + '">').join("");
+  const DIETS = [["Vegetarian",0],["Vegan",0],["Pescatarian",0],["Halal",0],["Kosher",0],["No pork",0],["No alcohol",0],["Gluten-free / coeliac",1],["Lactose-free",0],["Nut allergy",1],["Shellfish / seafood allergy",1],["Other",1]];
+  $("#dietGrid").innerHTML = DIETS.map(d => '<label class="opt"><input type="checkbox" name="dietopt" value="' + esc(d[0]) + '" data-detail="' + d[1] + '"> ' + esc(d[0]) + '</label>').join("");
+
+  const form = $("#rsvpForm"), loadedAt = Date.now(), details = $("#details");
+  const radio = n => (form.querySelector('input[name="' + n + '"]:checked') || {}).value || "";
+  const opts = () => $$('input[name="dietopt"]:checked', form).map(c => c.value);
+  const needDetails = () => $$('input[name="dietopt"]:checked', form).some(c => c.dataset.detail === "1");
+  const sync = () => {
+    $("#dinnerFields").hidden = radio("attend") !== "Yes";
+    $("#dietFields").hidden = $("#dinnerFields").hidden || radio("diet") !== "Yes";
+    $("#detailsReq").hidden = !needDetails();
+  };
+  form.addEventListener("change", sync);
+  details.addEventListener("input", () => { $("#count").textContent = details.value.length + " / 300"; });
+
+  const mark = (id, bad) => { const el = document.getElementById(id); bad ? el.setAttribute("aria-invalid", "true") : el.removeAttribute("aria-invalid"); return bad; };
+  const validate = () => {
+    const v = id => $("#" + id).value.trim();
+    const yes = radio("attend") === "Yes", dy = yes && radio("diet") === "Yes";
+    const bad = [
+      mark("f-name", v("name").length < 3) && "f-name",
+      mark("f-org", v("org").length < 2) && "f-org",
+      mark("f-country", !COUNTRIES.includes(v("country"))) && "f-country",
+      mark("f-email", !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email"))) && "f-email",
+      mark("f-attend", !radio("attend")) && "f-attend",
+      mark("f-diet", yes && !radio("diet")) && "f-diet",
+      mark("f-dietopts", dy && !opts().length) && "f-dietopts",
+      mark("f-details", dy && needDetails() && details.value.trim().length < 2) && "f-details",
+      mark("f-consent", !$("#consent").checked) && "f-consent"
+    ].filter(Boolean);
+    if (bad.length) {
+      $("#formMsg").textContent = "Please check the " + bad.length + " highlighted field" + (bad.length > 1 ? "s" : "") + ".";
+      const i = document.getElementById(bad[0]).querySelector("input,textarea"); if (i) i.focus();
+    }
+    return !bad.length;
+  };
+  const collect = () => {
+    const yes = radio("attend") === "Yes", dy = yes && radio("diet") === "Yes";
+    return { submittedAt: new Date().toISOString(), name: $("#name").value.trim(), organisation: $("#org").value.trim(), country: $("#country").value.trim(), email: $("#email").value.trim(), phone: "",
+      attendDinner: radio("attend"), joinTour: yes ? (radio("tour") || "Not specified") : "", dietaryRequirements: yes ? radio("diet") : "",
+      dietaryOptions: dy ? opts() : [], dietaryDetails: dy ? details.value.trim().slice(0, 300) : "", consent: true,
+      dietaryOptionsText: dy ? opts().join(", ") : "",
+      submittedLocal: new Intl.DateTimeFormat("en-GB", {timeZone: "Europe/Skopje", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit"}).format(new Date()).replace(",", "") };
+  };
+  const done = (d, viaMail) => {
+    const yes = d.attendDinner === "Yes";
+    const diet = d.dietaryRequirements === "Yes" ? d.dietaryOptions.join(", ") + (d.dietaryDetails ? " (" + d.dietaryDetails + ")" : "") : "None";
+    area.innerHTML = '<div class="done" tabindex="-1" id="doneBox"><h3>Thank you, ' + esc(d.name) + '!</h3>' +
+      (yes ? '<p>Your place at the dinner is registered' + (viaMail ? ' once you send the e-mail' : '') + '.</p><p class="small"><strong>Tour:</strong> ' + esc(d.joinTour) + '<br><strong>Dietary requirements:</strong> ' + esc(diet) + '</p><p class="small">See you on 09 December at 19:30 at Restaurant Roosty, Blvd. Partizanski Odredi 89.</p>'
+           : '<p>We have noted that you will not attend the dinner. Thank you for letting us know.</p>') +
+      (viaMail ? '<p class="small"><strong>One more step:</strong> your e-mail app opened with your answers. Please press Send. If nothing opened, write to ' + CONFIG.FALLBACK_EMAIL + '.</p>' : '') +
+      '<p class="small muted" style="margin:0">Need to change something? Write to ' + CONFIG.FALLBACK_EMAIL + '.</p></div>';
+    $("#doneBox").focus();
+  };
+  let sending = false;
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    $("#formMsg").textContent = "";
+    if (sending || $("#website").value) return;
+    if (Date.now() - loadedAt < 3000) { $("#formMsg").textContent = "Please review your answers and try again."; return; }
+    if (!validate()) return;
+    const d = collect(), btn = $("#submitBtn");
+    sending = true; btn.disabled = true; btn.textContent = "Sending…";
+    const viaMail = () => {
+      const lines = ["RSVP: Dinner at Restaurant Roosty, 09.12.2026", "", "Name: " + d.name, "Organisation: " + d.organisation, "Country: " + d.country, "E-mail: " + d.email, "Attend dinner: " + d.attendDinner];
+      if (d.attendDinner === "Yes") {
+        lines.push("Sightseeing tour: " + d.joinTour, "Dietary requirements: " + d.dietaryRequirements + (d.dietaryOptions.length ? " (" + d.dietaryOptions.join(", ") + ")" : ""));
+        if (d.dietaryDetails) lines.push("Details: " + d.dietaryDetails);
+      }
+      lines.push("", "Consent given: Yes");
+      location.href = "mailto:" + CONFIG.FALLBACK_EMAIL + "?subject=" + encodeURIComponent("RSVP Dinner 09.12.2026: " + d.name) + "&body=" + encodeURIComponent(lines.join("\n"));
+      setTimeout(() => done(d, true), 400);
+    };
+    if (!CONFIG.FORM_ENDPOINT) { viaMail(); return; }
+    // Build the RSVP link. Opening it (in a new tab) writes the row to Excel and shows a confirmation page.
+    const yes = d.attendDinner === "Yes";
+    const safe = v => /^[=+\-@]/.test(v) ? "'" + v : v;   // keep Excel from reading answers as formulas
+    const q = new URLSearchParams({
+      t: d.submittedLocal, n: safe(d.name), o: safe(d.organisation), c: safe(d.country), e: safe(d.email),
+      d: d.attendDinner, s: yes ? d.joinTour : "", r: yes ? d.dietaryRequirements : "",
+      x: d.dietaryOptionsText, a: safe(d.dietaryDetails)
+    });
+    const url = CONFIG.FORM_ENDPOINT + "&" + q.toString();
+    form.hidden = true;
+    area.insertAdjacentHTML("beforeend", '<div class="done" tabindex="-1" id="doneBox"><h3 style="color:var(--navy)">Last step: send your RSVP</h3>' +
+      '<p class="small">Please check your answers, then press <strong>Send RSVP</strong>. A confirmation page opens in a new tab.</p>' +
+      '<p class="small"><strong>Name:</strong> ' + esc(d.name) + '<br><strong>Organisation:</strong> ' + esc(d.organisation) + '<br><strong>Dinner:</strong> ' + esc(yes ? "Yes" : "No") +
+      (yes ? '<br><strong>Tour:</strong> ' + esc(d.joinTour) + '<br><strong>Dietary requirements:</strong> ' + esc(d.dietaryRequirements === "Yes" ? d.dietaryOptionsText + (d.dietaryDetails ? " (" + d.dietaryDetails + ")" : "") : "None") : '') + '</p>' +
+      '<a class="btn red big" id="sendLink" target="_blank" rel="noopener">Send RSVP ↗</a> ' +
+      '<button type="button" class="btn" id="editBtn" style="margin-top:8px">Edit answers</button></div>');
+    const link = $("#sendLink");
+    link.href = url;   // set as a property, never inserted as markup
+    link.addEventListener("click", () => setTimeout(() => done(d, false), 600));
+    $("#editBtn").addEventListener("click", () => { $("#doneBox").remove(); form.hidden = false; sending = false; btn.disabled = false; btn.textContent = "Review and send RSVP"; });
+    $("#doneBox").focus();
+  });
+}
+}
+</script>
+</body>
+</html>
